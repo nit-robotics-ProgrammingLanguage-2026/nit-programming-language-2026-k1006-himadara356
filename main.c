@@ -42,9 +42,9 @@ int main(void)
     if(n>=1)
     {
     avg = sum/n;
-    printf("min=%d\n",min);
-        printf("max=%d\n",max);
-        printf("avg=%.2lf\n",avg);
+    printf("min=%d",min);
+        printf("max=%d",max);
+        printf("avg=%.2lf",avg);
         free(ptr);
     }
     return 0;
