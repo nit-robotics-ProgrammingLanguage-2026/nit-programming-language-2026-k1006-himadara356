@@ -42,8 +42,8 @@ int main(void)
     if(n>=1)
     {
     avg = sum/n;
-    printf("min=%d",min);
-        printf("max=%d",max);
+    printf("min=%d ",min);
+        printf("max=%d ",max);
         printf("avg=%.2lf",avg);
         free(ptr);
     }
